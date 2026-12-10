@@ -16,19 +16,24 @@ DriveTune và TiviNhà là hai ứng dụng Android miễn phí cho hai nhu cầ
 - 📺 **Live TV — truyền hình trực tiếp miễn phí**: chỉ **VTV1, VTV2, VTV3, VTV7, VTV8, VTV9** qua VTV Go chính chủ. Không cần dò kênh: app tự thử mỗi kênh một lần, nhớ kết quả 365 ngày; danh sách kênh giữ nguyên thứ tự, kênh chết chỉ được đánh dấu. Tìm kênh, **kênh yêu thích**, nút vô lăng để **chuyển kênh**, hiện **chương trình đang chiếu / kế tiếp** khi có lịch.
 - 🗣️ **"Hey Google, phát … trên DriveTune"**: Trợ lý Google tìm và phát ngay, xếp các bài sau vào hàng chờ.
 - ⏭️ **Nút vô lăng đi theo hàng chờ**: hết hàng chờ thì tự phát các bài liên quan (cùng thể loại); hàng chờ tự dài thêm, nghe không hụt.
-- 🚗 **Nối Android Auto là vào Chế độ lái và phát tiếp**, rút ra là về trang YouTube; ảnh nền tự tối đi ban đêm cho khỏi chói.
+- 🚗 **Nối Android Auto là vào Chế độ lái và phát tiếp**, rút ra là về trang YouTube; giao diện tối, màu theo icon.
 - 🎬 **Bật/tắt video trên điện thoại**: tuỳ chọn chỉ áp dụng ngoài Android Auto; khi nối Android Auto luôn ẩn hình, chỉ phát tiếng và ép luồng xuống 144p.
-- 🖼️ **12 ảnh nền HD, 12 chủ đề**: oải hương, biển, hoa anh đào, đồi chè, rừng thu, núi tuyết, đồng hoa, đáy biển, phố đêm, ngân hà và hai hình đĩa than. Màu tươi mà không chói.
-- 🔎 **Tìm bài**: ô tìm viền xanh dễ nhận ra; ô trống thì bên dưới có các ô **Tìm nhanh** theo chủ đề (Khoa học, Điều thú vị, Khám phá, Du lịch các nước, Thế giới động vật, Bí ẩn, Lịch sử, Sách thay đổi cuộc sống, nhạc…), gõ chữ là ẩn đi; chạm bài là phát, các kết quả sau thành bài kế tiếp; kéo xuống là hiện thêm kết quả; trên Android Auto có bàn phím to và nút nói.
+- 🎨 **Giao diện theo màu icon**: nền cố định, điểm nhấn tím cùng dải xanh–hồng; không có tính năng chọn hình nền.
+- 🔎 **Tìm bài**: ô tìm viền tím dễ nhận ra; ô trống thì bên dưới có các ô **Tìm nhanh** theo chủ đề (Khoa học, Điều thú vị, Khám phá, Du lịch các nước, Thế giới động vật, Bí ẩn, Lịch sử, Sách thay đổi cuộc sống, nhạc…), gõ chữ là ẩn đi; chạm bài là phát, các kết quả sau thành bài kế tiếp; kéo xuống là hiện thêm kết quả; trên Android Auto có bàn phím to và nút nói.
 - 🎲 **Ngẫu nhiên ưu tiên Yêu thích**: bắt đầu bằng bài yêu thích, xen bài ngẫu nhiên nhiều thể loại; Next tiếp tục qua hàng chờ và tự lấy lượt bài ngẫu nhiên tiếp theo.
 - ℹ️ **Giới thiệu & miễn trừ trách nhiệm**: có thông tin nhà phát triển và điều khoản sử dụng trong Cài đặt.
 - 🔔 **Tự báo có bản mới**: cập nhật ngay trong Cài đặt, không phải lên GitHub tải tay.
 - 🔇 **Không quảng cáo**: chặn từ gốc, bài vào luôn không phải chờ.
 - 📱 **Phát nền, tắt màn hình vẫn nghe**, điều khiển qua thông báo và Android Auto; không còn bong bóng nổi hay quyền hiển thị trên ứng dụng khác.
-- 🚗 **Chế độ lái**: nút to, nền tối, ảnh nền tĩnh + tên bài, nút ♥ lưu bài đang phát, nút ⏻ **tắt app** một chạm, nút vô lăng chuyển bài được. Chỉ hiện khi nối Android Auto, không có nút mở / đóng tay.
+- 🚗 **Chế độ lái**: nút to, nền tối, khung màu theo icon + tên bài, nút ♥ lưu bài đang phát, nút ⏻ **tắt app** một chạm, nút vô lăng chuyển bài được. Chỉ hiện khi nối Android Auto, không có nút mở / đóng tay.
 - ⏸️ **Dừng là dừng**: bấm tạm dừng (Chế độ lái, vô lăng, thông báo) là dừng ngay; chuyển sang radio của xe hay mở app nhạc khác thì DriveTune tự dừng, có cuộc gọi thì dừng rồi phát tiếp khi gác máy.
 - 🧭 **Menu nhanh** (trong Chế độ lái hoặc bấm nút menu): Ngẫu nhiên · Tìm (gợi ý và bài vừa nghe) · Yêu thích · TV; các mục là icon vừa một hàng, không phải trượt ngang.
-- ▶️ **Dùng như YouTube thường**: bật trong Cài đặt là app thành trình xem YouTube gọn trên điện thoại — chỉ trang YouTube, có video ngoài Android Auto, không quảng cáo, tìm bằng giọng nói, nút ♥ trên thanh tìm lưu bài đang xem vào Yêu thích; ẩn Chế độ lái, menu, TV, ảnh nền.
+- ▶️ **Dùng như YouTube thường**: bật trong Cài đặt là app thành trình xem YouTube gọn trên điện thoại — chỉ trang YouTube, có video ngoài Android Auto, không quảng cáo, tìm bằng giọng nói, nút ♥ trên thanh tìm lưu bài đang xem vào Yêu thích; ẩn Chế độ lái, menu và TV.
+
+## Bản 3.0.11
+
+- Bỏ tính năng chọn hình nền; thay bằng nền màu cố định theo dải xanh–hồng của icon.
+- Đồng bộ màu giao diện sáng và Chế độ lái theo màu thương hiệu.
 
 ## Bản 3.0.0
 
@@ -219,8 +224,6 @@ Từ 2.4.0, app phát được **mà không cần mở trên điện thoại**. 
 
 **Nói xong mà không tìm gì?** Đã sửa ở 2.4.0: câu nói được nhận ngay trong app, không qua hộp thoại riêng (hộp thoại này hay không hiện được trên màn hình xe), rồi phát bài đầu tiên luôn.
 
-**Đổi ảnh nền màn phát?** Cài đặt (chạm logo) → **Hình nền** → chạm một trong 10 ảnh: Đồng oải hương · Biển nhiệt đới · Hoa anh đào · Đồi chè · Rừng thu · Núi tuyết · Đồng hoa · Đáy biển · Phố đêm · Dải ngân hà. Ảnh có sẵn trong app, không tải qua mạng.
-
 **Tìm và nghe bài?** Bấm nút **menu** cạnh ô tìm (hoặc nút menu trong Chế độ lái) → mục **Tìm** → chạm một gợi ý bên dưới ô tìm (tìm gần đây, từ khoá hay dùng) hoặc gõ tên bài → chạm bài là phát ngay, các kết quả sau tự thành bài kế tiếp. Kéo xuống cuối là tải thêm kết quả. Từ 2.41.0 không còn mục Hàng chờ và nút +. Trên màn hình Android Auto, ô tìm dùng bàn phím to của app thay cho bàn phím hệ thống (vốn hiện bé tí, không gõ được). Hàng chờ phát từ một lần tìm hay một danh sách thì **kéo xuống là dài thêm**, và tự nối dài khi sắp hết bài.
 
 **Bấm next trên vô lăng thì phát bài nào?** Bài kế trong hàng chờ. Hết hàng chờ thì app tải thêm theo lần tìm / danh sách đang phát; không còn nữa thì phát **các bài liên quan tới bài đang nghe** (thường cùng thể loại, ca sĩ). Nút prev: đã nghe quá 5 giây thì về đầu bài, bấm tiếp thì về bài trước.
@@ -248,7 +251,7 @@ Từ 2.4.0, app phát được **mà không cần mở trên điện thoại**. 
 Ứng dụng Android bọc WebView phát **YouTube / YouTube Music dạng audio-first**, làm riêng cho lúc lái xe — **Chế độ lái** nút to chữ rõ, thư viện Yêu thích / Hàng chờ / Danh sách dựng sẵn, lệnh nói, chạy nhạc nền, chặn quảng cáo, và **chạy được trên Android Auto** (cả giao diện media chuẩn lẫn chiếu màn hình).
 
 - Package: `com.gsvn.aamusic`
-- minSdk 35 · targetSdk 36 · versionName 3.0.6
+- minSdk 35 · targetSdk 36 · versionName 3.0.11
 - Ngôn ngữ: Kotlin + WebView (không dùng thư viện player riêng)
 
 > ⚠️ Dự án mang tính học tập / cá nhân. Việc bọc YouTube trong WebView, chặn quảng cáo và giả dạng app điều hướng để lên Android Auto có thể vi phạm ToS của YouTube/Google. Tự chịu trách nhiệm khi dùng.
@@ -259,7 +262,7 @@ Từ 2.4.0, app phát được **mà không cần mở trên điện thoại**. 
 
 1. [Kiến trúc tổng quan](#kiến-trúc-tổng-quan)
 2. [Các kỹ thuật cốt lõi](#các-kỹ-thuật-cốt-lõi)
-   - [1. Bật/tắt video – ảnh nền](#1-bậttắt-video--ảnh-nền)
+   - [1. Bật/tắt video](#1-bậttắt-video)
    - [2. Phát nền khi tắt màn hình / chuyển app (spoof visibility)](#2-phát-nền-khi-tắt-màn-hình--chuyển-app-spoof-visibility)
    - [3. Foreground service + WakeLock + AudioFocus](#3-foreground-service--wakelock--audiofocus)
    - [4. MediaSession + nút chuyển bài trên vô lăng](#4-mediasession--nút-chuyển-bài-trên-vô-lăng)
@@ -298,7 +301,7 @@ App chỉ là một `WebView` full-screen trỏ vào YouTube Music, cộng thêm
 | [SponsorBlock.kt](app/src/main/java/com/gsvn/aamusic/web/SponsorBlock.kt) | Bỏ qua đoạn sponsor/intro/outro |
 | [PlaybackGuard.kt](app/src/main/java/com/gsvn/aamusic/web/PlaybackGuard.kt) | Tự phát lại khi trang tự dừng + chọn chất lượng luồng |
 | [MediaSessionHolder.kt](app/src/main/java/com/gsvn/aamusic/player/MediaSessionHolder.kt) | Phiên media dùng chung — nhận nút chuyển bài trên vô lăng |
-| [DriveMode.kt](app/src/main/java/com/gsvn/aamusic/ui/DriveMode.kt) | Lớp phủ Chế độ lái (nút to, nền tối, ảnh bìa) |
+| [DriveMode.kt](app/src/main/java/com/gsvn/aamusic/ui/DriveMode.kt) | Lớp phủ Chế độ lái (nút to, nền tối theo màu icon) |
 | [LibrarySheet.kt](app/src/main/java/com/gsvn/aamusic/ui/LibrarySheet.kt) | Bảng Ngẫu nhiên · Tìm · Yêu thích · TV |
 | [DriveLibrary.kt](app/src/main/java/com/gsvn/aamusic/data/DriveLibrary.kt) | Yêu thích / vừa nghe / hàng chờ / điểm nghe tiếp |
 | [DrivePlaylists.kt](app/src/main/java/com/gsvn/aamusic/data/DrivePlaylists.kt) | 29 danh sách dựng sẵn: lái xe, thể loại, nghe & học |
@@ -310,7 +313,7 @@ App chỉ là một `WebView` full-screen trỏ vào YouTube Music, cộng thêm
 | [PlaybackHost.kt](app/src/main/java/com/gsvn/aamusic/player/PlaybackHost.kt) | Luôn có WebView để phát (dựng ngầm khi app chưa mở) + nhịp poll chung |
 | [YouTubeSearch.kt](app/src/main/java/com/gsvn/aamusic/data/YouTubeSearch.kt) | Tìm bài native (InnerTube), trang sau, bài liên quan |
 | [ArtworkProvider.kt](app/src/main/java/com/gsvn/aamusic/player/ArtworkProvider.kt) | Ảnh bìa `content://` cho màn hình xe |
-| [VideoMode.kt](app/src/main/java/com/gsvn/aamusic/web/VideoMode.kt) | Bật/tắt video, ảnh nền màn phát |
+| [VideoMode.kt](app/src/main/java/com/gsvn/aamusic/web/VideoMode.kt) | Bật/tắt video, nền nghe tiếng theo màu thương hiệu |
 | [VoiceCommands.kt](app/src/main/java/com/gsvn/aamusic/voice/VoiceCommands.kt) | Hiểu câu nói thành thao tác |
 | [SettingsSheet.kt](app/src/main/java/com/gsvn/aamusic/ui/SettingsSheet.kt) | Cài đặt + giới thiệu |
 | [AndroidManifest.xml](app/src/main/AndroidManifest.xml) | Khai báo intent-filter giả dạng app điều hướng cho Android Auto |
@@ -319,16 +322,14 @@ App chỉ là một `WebView` full-screen trỏ vào YouTube Music, cộng thêm
 
 ## Các kỹ thuật cốt lõi
 
-### 1. Bật/tắt video – ảnh nền
+### 1. Bật/tắt video
 
 App **không** dùng player audio riêng; nó vẫn phát thẻ `<video>` của YouTube. Công tắc **Hiện video** trong Cài đặt ([VideoMode](app/src/main/java/com/gsvn/aamusic/web/VideoMode.kt)) quyết định cách hiển thị:
 
-- **Tắt** (mặc định): gắn class `yta-audio-only` lên `<html>`. Class này **ẩn bề mặt video bằng CSS** (`visibility: hidden`, không dùng `display: none`, để video vẫn decode và phát tiếng) và phủ kín khung phát bằng **ảnh nền** người dùng chọn — không hiện ảnh bìa bài hát, để màn hình yên, không đổi màu theo từng bài. Luồng hình bị ép xuống 144p nếu bật *Tiết kiệm dữ liệu*.
+- **Tắt** (mặc định): gắn class `yta-audio-only` lên `<html>`. Class này **ẩn bề mặt video bằng CSS** (`visibility: hidden`, không dùng `display: none`, để video vẫn decode và phát tiếng) và dùng nền tối theo màu thương hiệu. Luồng hình bị ép xuống 144p nếu bật *Tiết kiệm dữ liệu*.
 - **Bật**: hiện video như YouTube và bỏ ép chất lượng.
 
-Đổi công tắc chỉ đổi một class CSS, không nạp lại trang, nên nhạc không bị ngắt. Lớp ảnh nền được chèn ngay sau khung video trong `#movie_player`, không đặt `z-index`, và có `pointer-events: none`. Vì vậy nút điều khiển của trình phát vẫn nằm trên và vẫn bấm được.
-
-[PlayerBackgrounds](app/src/main/java/com/gsvn/aamusic/data/PlayerBackgrounds.kt): 10 ảnh JPEG 1920×1080 (~60–250 KB mỗi ảnh) trong `res/drawable-nodpi`, mỗi ảnh một chủ đề, vẽ phẳng, màu tươi nhưng không chói. Trang nạp ảnh qua đường dẫn giả `<origin>/__drivetune/bg/<id>.jpg`; `shouldInterceptRequest` trả thẳng từ tài nguyên của app, cùng origin nên không vướng CSP, không nhân đôi tệp. Ô ảnh lớn của Chế độ lái dùng cùng ảnh đó.
+Đổi công tắc chỉ đổi một class CSS, không nạp lại trang, nên nhạc không bị ngắt. Nền Chế độ lái và nền audio-only dùng dải màu cố định theo icon; không tải hay chọn ảnh nền.
 
 ### 2. Phát nền khi tắt màn hình / chuyển app (spoof visibility)
 
@@ -373,7 +374,7 @@ Phiên luôn được `setPlaybackState` ngay từ lúc tạo; thiếu bước n
 
 ### 5. Phát nền và thông báo điều khiển
 
-[BackgroundPlaybackService](app/src/main/java/com/gsvn/aamusic/BackgroundPlaybackService.kt) giữ phát nền bằng foreground service và WakeLock; thông báo MediaStyle cùng MediaSession cung cấp nút bài trước / phát-tạm dừng / bài kế / dừng. Không có cửa sổ nổi hay quyền hiển thị trên ứng dụng khác. Khi Android Auto kết nối, video luôn bị ẩn và chất lượng luồng bị ép xuống 144p; Drive Mode chỉ hiển thị ảnh nền tĩnh.
+[BackgroundPlaybackService](app/src/main/java/com/gsvn/aamusic/BackgroundPlaybackService.kt) giữ phát nền bằng foreground service và WakeLock; thông báo MediaStyle cùng MediaSession cung cấp nút bài trước / phát-tạm dừng / bài kế / dừng. Không có cửa sổ nổi hay quyền hiển thị trên ứng dụng khác. Khi Android Auto kết nối, video luôn bị ẩn và chất lượng luồng bị ép xuống 144p; Drive Mode dùng nền màu cố định theo icon.
 
 ### 6. PlayerController – điều khiển qua JS injection
 
