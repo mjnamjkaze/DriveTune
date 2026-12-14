@@ -28,7 +28,12 @@ DriveTune và TiviNhà là hai ứng dụng Android miễn phí cho hai nhu cầ
 - 🚗 **Chế độ lái**: nút to, nền tối, khung màu theo icon + tên bài, nút ♥ lưu bài đang phát, nút ⏻ **tắt app** một chạm, nút vô lăng chuyển bài được. Chỉ hiện khi nối Android Auto, không có nút mở / đóng tay.
 - ⏸️ **Dừng là dừng**: bấm tạm dừng (Chế độ lái, vô lăng, thông báo) là dừng ngay; chuyển sang radio của xe hay mở app nhạc khác thì DriveTune tự dừng, có cuộc gọi thì dừng rồi phát tiếp khi gác máy.
 - 🧭 **Menu nhanh** (trong Chế độ lái hoặc bấm nút menu): Ngẫu nhiên · Tìm (gợi ý và bài vừa nghe) · Yêu thích · TV; các mục là icon vừa một hàng, không phải trượt ngang.
-- ▶️ **Dùng như YouTube thường**: bật trong Cài đặt là app thành trình xem YouTube gọn trên điện thoại — chỉ trang YouTube, có video ngoài Android Auto, không quảng cáo, tìm bằng giọng nói, nút ♥ trên thanh tìm lưu bài đang xem vào Yêu thích; ẩn Chế độ lái, menu và TV.
+- ▶️ **Dùng như YouTube thường**: bật trong Cài đặt là app thành trình xem YouTube gọn trên điện thoại — chỉ trang YouTube, có nút **Quay lại / Trang chủ** trên thanh tìm để về trang chủ bất cứ lúc nào khi đang xem video, xem toàn màn hình xoay ngang ngoài Android Auto, không quảng cáo, tìm bằng giọng nói, nút ♥ lưu bài đang xem vào Yêu thích; ẩn Chế độ lái, menu và TV.
+
+## Bản 3.0.12
+
+- Dùng như YouTube thường: thêm nút **Quay lại (←)** và **Trang chủ (🏠)** ngay trên thanh tìm kiếm để khi mở video hoặc kết quả tìm kiếm luôn quay lại trang chủ được ngay; bấm Back khi không còn lịch sử lùi cũng tự về trang chủ thay vì thoát app.
+- Rời trang xem video về trang chủ / danh sách tìm kiếm là dừng hẳn tiếng bài cũ, không còn tự phát đè trên nền; bấm toàn màn hình xoay ngang phủ kín màn hình.
 
 ## Bản 3.0.11
 
@@ -251,7 +256,7 @@ Từ 2.4.0, app phát được **mà không cần mở trên điện thoại**. 
 Ứng dụng Android bọc WebView phát **YouTube / YouTube Music dạng audio-first**, làm riêng cho lúc lái xe — **Chế độ lái** nút to chữ rõ, thư viện Yêu thích / Hàng chờ / Danh sách dựng sẵn, lệnh nói, chạy nhạc nền, chặn quảng cáo, và **chạy được trên Android Auto** (cả giao diện media chuẩn lẫn chiếu màn hình).
 
 - Package: `com.gsvn.aamusic`
-- minSdk 35 · targetSdk 36 · versionName 3.0.11
+- minSdk 35 · targetSdk 36 · versionName 3.0.12
 - Ngôn ngữ: Kotlin + WebView (không dùng thư viện player riêng)
 
 > ⚠️ Dự án mang tính học tập / cá nhân. Việc bọc YouTube trong WebView, chặn quảng cáo và giả dạng app điều hướng để lên Android Auto có thể vi phạm ToS của YouTube/Google. Tự chịu trách nhiệm khi dùng.
