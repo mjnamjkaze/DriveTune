@@ -12,7 +12,7 @@ DriveTune và TiviNhà là hai ứng dụng Android miễn phí cho hai nhu cầ
 
 **Đã bỏ tính năng đọc truyện** khỏi DriveTune (điện thoại/Android Auto) và TiviNhà.
 
-- ✅ **Android Auto khi xe đang chạy**: dùng giao diện media chuẩn của Android Auto; mục **Ngẫu nhiên** gộp nút phát ngẫu nhiên, cụm tìm gần đây, vài từ khoá gợi ý và bài đã nghe.
+- ✅ **Android Auto khi xe đang chạy**: dùng giao diện media chuẩn của Android Auto với 4 tab **Tìm · Ngẫu nhiên · Yêu thích · Truyền hình**; tab **Tìm** nằm ngay góc trái đầu tiên, đồng bộ hai chiều với nút 🔍 / tìm giọng nói trên màn hình ô tô và vô lăng (`MEDIA_PLAY_FROM_SEARCH`).
 - 📺 **Live TV — truyền hình trực tiếp miễn phí**: chỉ **VTV1, VTV2, VTV3, VTV7, VTV8, VTV9** qua VTV Go chính chủ. Không cần dò kênh: app tự thử mỗi kênh một lần, nhớ kết quả 365 ngày; danh sách kênh giữ nguyên thứ tự, kênh chết chỉ được đánh dấu. Tìm kênh, **kênh yêu thích**, nút vô lăng để **chuyển kênh**, hiện **chương trình đang chiếu / kế tiếp** khi có lịch.
 - 🗣️ **"Hey Google, phát … trên DriveTune"**: Trợ lý Google tìm và phát ngay, xếp các bài sau vào hàng chờ.
 - ⏭️ **Nút vô lăng đi theo hàng chờ**: hết hàng chờ thì tự phát các bài liên quan (cùng thể loại); hàng chờ tự dài thêm, nghe không hụt.
@@ -27,8 +27,13 @@ DriveTune và TiviNhà là hai ứng dụng Android miễn phí cho hai nhu cầ
 - 📱 **Phát nền, tắt màn hình vẫn nghe**, điều khiển qua thông báo và Android Auto; không còn bong bóng nổi hay quyền hiển thị trên ứng dụng khác.
 - 🚗 **Chế độ lái**: nút to, nền tối, khung màu theo icon + tên bài, nút ♥ lưu bài đang phát, nút ⏻ **tắt app** một chạm, nút vô lăng chuyển bài được. Chỉ hiện khi nối Android Auto, không có nút mở / đóng tay.
 - ⏸️ **Dừng là dừng**: bấm tạm dừng (Chế độ lái, vô lăng, thông báo) là dừng ngay; chuyển sang radio của xe hay mở app nhạc khác thì DriveTune tự dừng, có cuộc gọi thì dừng rồi phát tiếp khi gác máy.
-- 🧭 **Menu nhanh** (trong Chế độ lái hoặc bấm nút menu): Ngẫu nhiên · Tìm (gợi ý và bài vừa nghe) · Yêu thích · TV; các mục là icon vừa một hàng, không phải trượt ngang.
+- 🧭 **Menu nhanh** (trong Chế độ lái hoặc bấm nút menu): **Tìm** (đặt đầu tiên góc trái) · Ngẫu nhiên · Yêu thích · TV; các mục là icon vừa một hàng, không phải trượt ngang.
 - ▶️ **Dùng như YouTube thường**: bật trong Cài đặt là app thành trình xem YouTube gọn trên điện thoại — chỉ trang YouTube, có nút **Quay lại / Trang chủ** trên thanh tìm để về trang chủ bất cứ lúc nào khi đang xem video, xem toàn màn hình xoay ngang ngoài Android Auto, không quảng cáo, tìm bằng giọng nói, nút ♥ lưu bài đang xem vào Yêu thích; ẩn Chế độ lái, menu và TV.
+
+## Bản 3.0.13
+
+- Android Auto & Chế độ lái: tách tab **Tìm** riêng đặt ở vị trí đầu tiên góc bên trái (trên cả cây duyệt Android Auto, bảng Menu và cột điều khiển bên trái của Chế độ lái ngang) để dễ bấm; khai báo đầy đủ `MEDIA_PLAY_FROM_SEARCH` / `MEDIA_SEARCH` và đồng bộ hai chiều kết quả, lịch sử tìm với nút 🔍 / mic trên màn hình ô tô.
+- TiviNhà: bỏ hẳn mục *Khám phá khủng long*; thêm các chủ đề mặc định **Nguyên lý hoạt động**, **Máy móc & Cơ khí**, **Quy trình chế tạo**, **Vật lý & Điện tử**, **Công nghệ & Robot** và mở rộng **Phát minh vĩ đại**, **Khám phá khoa học**.
 
 ## Bản 3.0.12
 
@@ -256,7 +261,7 @@ Từ 2.4.0, app phát được **mà không cần mở trên điện thoại**. 
 Ứng dụng Android bọc WebView phát **YouTube / YouTube Music dạng audio-first**, làm riêng cho lúc lái xe — **Chế độ lái** nút to chữ rõ, thư viện Yêu thích / Hàng chờ / Danh sách dựng sẵn, lệnh nói, chạy nhạc nền, chặn quảng cáo, và **chạy được trên Android Auto** (cả giao diện media chuẩn lẫn chiếu màn hình).
 
 - Package: `com.gsvn.aamusic`
-- minSdk 35 · targetSdk 36 · versionName 3.0.12
+- minSdk 35 · targetSdk 36 · versionName 3.0.13
 - Ngôn ngữ: Kotlin + WebView (không dùng thư viện player riêng)
 
 > ⚠️ Dự án mang tính học tập / cá nhân. Việc bọc YouTube trong WebView, chặn quảng cáo và giả dạng app điều hướng để lên Android Auto có thể vi phạm ToS của YouTube/Google. Tự chịu trách nhiệm khi dùng.
