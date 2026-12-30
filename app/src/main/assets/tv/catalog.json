@@ -1,0 +1,206 @@
+{
+ "version": 8,
+ "note": "Danh mục Live TV của DriveTune. Sửa file này trên nhánh main là mọi máy tự cập nhật trong 24 giờ, không cần ra bản mới. Chỉ thêm luồng công khai, miễn phí, của chính đài / nhà phân phối; không thêm luồng cần đăng nhập, DRM hay phát lại trái phép. Chỉ có 3 mục: Việt Nam (mọi thể loại), Tin tức (kênh tin tiếng Anh nổi tiếng) và Khoa học (khoa học / thiên nhiên / tài liệu tiếng Anh). Mọi mục lấy từ tv/*.m3u của DriveTune, chỉ gồm kênh đã thử phát được lúc tạo file. \"excludeGroups\" bỏ các thể loại chính trị / tôn giáo / bán hàng / đài tổng hợp…; mục Tin tức tự khai excludeGroups riêng. Mỗi lần sửa nhớ tăng \"version\": app bỏ qua bản từ xa cũ hơn bản kèm trong app.",
+ "languages": [
+  "en",
+  "vi"
+ ],
+ "blockedHosts": [
+  "fptplay",
+  "sctvdrm",
+  "dethich.pw",
+  "freem3u.xyz",
+  "vnns.net",
+  "bozztv.com",
+  "short.gy",
+  "sra72yz.s.gy",
+  "antik.sk",
+  "smartplaytv.in",
+  "mcquack.net",
+  "tangotv.in",
+  "jmp2.uk",
+  "cinerama.uz",
+  "anixa.tv",
+  "meung.app",
+  "xemzi",
+  "ddns",
+  "dyndns",
+  "no-ip",
+  "github.io",
+  "pages.dev",
+  "workers.dev",
+  "mjh.nz",
+  "githubusercontent"
+ ],
+ "sources": [
+  {
+   "category": "vietnam",
+   "url": "https://raw.githubusercontent.com/mjnamjkaze/DriveTune/main/tv/vietnam.m3u",
+   "label": "DriveTune (đã thử phát)",
+   "limit": 200,
+   "excludeGroups": []
+  },
+  {
+   "category": "news",
+   "url": "https://raw.githubusercontent.com/mjnamjkaze/DriveTune/main/tv/news.m3u",
+   "label": "iptv-org (tin tức tiếng Anh, DriveTune đã thử phát)",
+   "limit": 100,
+   "excludeGroups": []
+  },
+  {
+   "category": "documentary",
+   "url": "https://raw.githubusercontent.com/mjnamjkaze/DriveTune/main/tv/documentary.m3u",
+   "label": "iptv-org (khoa học, DriveTune đã thử phát)",
+   "limit": 100
+  }
+ ],
+ "epg": [
+  {
+   "url": "https://epg.pw/xmltv/epg_VN.xml",
+   "label": "epg.pw"
+  }
+ ],
+ "channels": [
+  {
+   "id": "AnNinhTV.vn@HD",
+   "name": "ANTV",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi",
+   "url": "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8",
+   "source": "liveh12.vtvprime.vn",
+   "epgName": "ANTV"
+  },
+  {
+   "id": "QPVN.vn@HD",
+   "name": "QPVN",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.imgur.com/GQO7UNu.png",
+   "url": "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8",
+   "source": "liveh12.vtvprime.vn",
+   "epgName": "QPVN (HD)"
+  },
+  {
+   "id": "HanoiTV1.vn@SD",
+   "name": "Hà Nội 1",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.imgur.com/Je3K25E.png",
+   "url": "https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8",
+   "source": "liveh34.vtvprime.vn",
+   "epgName": "Hà Nội 1  HD"
+  },
+  {
+   "id": "CanThoTV.vn@SD",
+   "name": "Cần Thơ TV",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.ibb.co/MDhNH26J/cantho1-2025.png",
+   "url": "https://live.canthotv.vn/live/tv/chunklist.m3u8",
+   "source": "live.canthotv.vn",
+   "epgName": "Cần Thơ TV1"
+  },
+  {
+   "id": "DongNaiTV1.vn@SD",
+   "name": "Đồng Nai 1",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.imgur.com/oQyioVa.png",
+   "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
+   "source": "vtvgolive-ott3.vtvdigital.vn",
+   "epgName": "Đồng Nai 1 HD"
+  },
+  {
+   "id": "DongThapTV.vn@SD",
+   "name": "Đồng Tháp TV",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.ibb.co/XFX7yw0/logo2-1.png",
+   "url": "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8",
+   "source": "liveh34.vtvprime.vn",
+   "epgName": "Đồng Tháp TV1"
+  },
+  {
+   "id": "ThaiNguyenTV.vn@SD",
+   "name": "Thái Nguyên TV",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://thainguyentv.vn/modules/frontend/themes/ptthtn/images/logo.png",
+   "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
+   "source": "streaming.thainguyentv.vn",
+   "epgName": "Thái Nguyên"
+  },
+  {
+   "id": "AnGiangTV1.vn@SD",
+   "name": "An Giang 1",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.imgur.com/mgp6RAU.png",
+   "url": "https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8",
+   "source": "tv.angiangtv.vn",
+   "epgName": "An Giang 1",
+   "geoBlocked": true
+  },
+  {
+   "id": "VietnamToday.vn@HD",
+   "name": "Vietnam Today",
+   "country": "VN",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://i.imgur.com/xW9rY7s.png",
+   "url": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
+   "source": "amagi-live.ondemandkorea.com",
+   "epgName": "Vietnam Today"
+  },
+  {
+   "id": "TVBVietnam.vn@SD",
+   "name": "TVB Vietnam",
+   "country": "US",
+   "language": "vi",
+   "categories": [
+    "vietnam"
+   ],
+   "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/TVB%20Vietnam.jpeg",
+   "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8",
+   "source": "amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv"
+  }
+ ],
+ "excludeGroups": [
+  "news",
+  "business",
+  "weather",
+  "legislative",
+  "religious",
+  "shop",
+  "general",
+  "undefined",
+  "xxx"
+ ]
+}
