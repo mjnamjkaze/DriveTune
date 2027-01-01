@@ -3,11 +3,11 @@
 Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTube không quảng cáo trên Android Auto & điện thoại** (`DriveTune`) và **xem YouTube không quảng cáo + truyền hình trực tiếp trên Android TV / Google TV** (`TiviNhà`).
 
 <p align="center">
-  <a href="https://github.com/mjnamjkaze/DriveTune/releases/latest"><b>⬇️ Tải bản 4.0.0 mới nhất (DriveTune &amp; TiviNhà)</b></a>
+  <a href="https://github.com/mjnamjkaze/DriveTune/releases/latest"><b>⬇️ Tải bản 4.1.0 mới nhất (DriveTune &amp; TiviNhà)</b></a>
 </p>
 
-- **`DriveTune-4.0.0.apk`** — điện thoại Android 15+ và Android Auto (hiển thị với tên **YouTube**).
-- **`TiviNha-4.0.0.apk`** — Android TV / Google TV (Android 8.0+ / API 26+).
+- **`DriveTune-4.1.0.apk`** — điện thoại Android 15+ và Android Auto (hiển thị với tên **YouTube**).
+- **`TiviNha-4.1.0.apk`** — Android TV / Google TV (Android 8.0+ / API 26+).
 
 ---
 
@@ -27,20 +27,20 @@ Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTub
 | :---: |
 | ![Drive Mode chỉ nghe tiếng](docs/demo/drivetune_audio_only.png) |
 
-> *Ghi chú: ảnh demo chụp trên màn hình Android Auto khi xe đỗ (`Desktop Head Unit`). Ảnh giao diện TiviNhà trên TV sẽ được bổ sung sau.*
+> *Ghi chú: ảnh Drive Mode là của bản 4.0.0, từ 4.1.0 giao diện đã đổi. Ảnh chụp trên màn hình Android Auto khi xe đỗ (`Desktop Head Unit`). Ảnh giao diện TiviNhà trên TV sẽ được bổ sung sau.*
 
 ---
 
 ## DriveTune — Android Auto & điện thoại
 
-- **Giao diện Drive Mode tối giản**: 4 lối tắt trên cùng (**Giọng nói · Ngẫu nhiên · Yêu thích · VTV1**) kèm nút **tắt app** một chạm; hàng điều khiển to dễ chạm, nút **♥ Yêu thích**, **Menu**, **Âm lượng**, và nút bật/tắt **Video**.
+- **Chế độ lái kiểu CarPlay**: thanh ô màu **Giọng nói · Ngẫu nhiên · Yêu thích · VTV1 · ✕** (✕ về app chính, nhạc vẫn phát), ảnh bìa + tốc độ ở giữa, hàng nút to dễ chạm gồm **♥**, **Menu**, **Âm lượng** và bật/tắt **Video**. Nối xe là luôn vào Chế độ lái.
 - **3 tab trong Menu thư viện**: **Ngẫu nhiên · Yêu thích · VTV1** (đã lược bỏ tab tìm kiếm thủ công để thao tác nhanh gọn hơn khi lái xe).
 - **18 chủ đề mở rộng liên tục trong mục Yêu thích**: hơn **1.000 từ khoá** được chọn lọc theo từng chủ đề (Khoa học, Khám phá, Lịch sử, Sách nói, Nhạc Việt, Âu Mỹ, Nhạc Trung, Lofi, Acoustic…), tự nối dài hàng chờ khi nghe gần hết.
 - **Live TV — duy nhất VTV1**: mở tab hoặc lối tắt **VTV1** là phát ngay luồng VTV Go chính chủ, hiển thị chương trình đang chiếu / kế tiếp khi có lịch.
 - **Hiện video ngay trong Drive Mode** (mặc định bật): phóng player toàn màn hình dưới lớp HUD bán trong suốt; chạm giữa màn hình để ẩn/hiện HUD. Tắt nút video (hoặc tắt trong Cài đặt) để chuyển về chế độ **chỉ nghe tiếng** và tự hạ luồng xuống 144p cho tiết kiệm dữ liệu.
   - *Lưu ý Android Auto*: ứng dụng sử dụng cấu hình chiếu màn hình (`appCategory="game"`), vì vậy trên các bản Android Auto nguyên bản mới (ví dụ Android Auto 17.9) hệ thống sẽ cho xem video khi **xe đỗ** và tự khoá/làm xám icon ứng dụng khi **xe di chuyển** (chỉ còn điều khiển tiếng ở thẻ media). Trên điện thoại hoặc màn hình Android chạy app trực tiếp, bật `Hiện video` vẫn xem bình thường.
-- **Hiện tốc độ xe (km/h) cỡ lớn**: công tắc **Cài đặt → LÁI XE → Hiện tốc độ xe (km/h)** (mặc định bật), hiển thị tốc độ GPS cỡ lớn giữa màn hình khi ở chế độ chỉ nghe tiếng và gọn ở góc trên bên phải khi đang xem video.
-- **Dùng như YouTube thường**: công tắc trong Cài đặt biến app thành trình xem YouTube gọn trên điện thoại (không quảng cáo, nút **Quay lại / Trang chủ**, tìm bằng giọng nói, nút ♥ lưu bài vào Yêu thích, xem toàn màn hình xoay ngang).
+- **Hiện tốc độ xe (km/h) cỡ lớn**: công tắc **Cài đặt → LÁI XE → Hiện tốc độ xe (km/h)** (mặc định bật). Số lớn cạnh ảnh bìa khi chỉ nghe tiếng, ở góc trên phải khi xem video, và ghi trên thẻ nhạc khi Google Maps đang chiếm màn hình.
+- **App chính trên điện thoại**: trình xem YouTube không quảng cáo, có nút **Quay lại / Trang chủ**, tìm bằng giọng nói, nút ♥ lưu bài vào Yêu thích, Menu thư viện, xem toàn màn hình xoay ngang.
 - **Chặn quảng cáo 3 lớp + SponsorBlock + chặn preview**: lọc mạng, cắt khoá quảng cáo từ JSON ở `document-start`, dọn DOM/skip tự động, bỏ qua đoạn tài trợ cộng đồng (`sponsor.ajay.app`), chặn video tự phát xem thử trong danh sách.
 - **Phát nền & điều khiển vô lăng**: foreground service + `MediaSession` dùng chung, giữ phát khi tắt màn hình / chuyển app, nhận nút chuyển bài trên vô lăng và Trợ lý Google (`"Hey Google, phát … trên DriveTune"`).
 - **Tự cập nhật trong app**: kiểm tra GitHub Releases định kỳ (tối đa 6 giờ/lần) hoặc bấm kiểm tra thủ công trong Cài đặt để tải và cài đè APK trực tiếp.
@@ -58,36 +58,34 @@ Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTub
 
 ---
 
-## Phiên bản 4.0.0
+## Phiên bản 4.1.0
 
 - **DriveTune**:
-  - Thêm tuỳ chọn **Hiện tốc độ xe (km/h)** cỡ lớn trong **Cài đặt → LÁI XE** (mặc định bật): số lớn ở giữa màn khi chỉ nghe tiếng, gọn góc trên phải khi xem video.
-  - Sửa lỗi tự bật lại menu thư viện che video khi nhạc/video đang phát.
-  - Chặn lưu nhầm mục Yêu thích có tiêu đề mặc định `"YouTube"`.
-  - Hoàn thiện chế độ **Hiện video** toàn màn hình dưới lớp HUD bán trong suốt, chạm giữa màn để ẩn/hiện HUD, nút bật/tắt video nhanh ngay trên Drive Mode.
-  - Gọn lại còn **3 tab (Ngẫu nhiên · Yêu thích · VTV1)**, 18 chủ đề hơn 1.000 từ khoá mở rộng liên tục, truyền hình chỉ giữ duy nhất **VTV1**.
-- **TiviNhà**:
-  - Đồng bộ bộ icon/banner mới, số phiên bản `4.0.0` (cùng mã `versionCode = 126` để cài đè từ bản cũ).
-  - Tự bổ sung các chủ đề khoa học/kỹ thuật mới và giữ nguyên trải nghiệm VTV Go độ phân giải cao nhất.
+  - Chế độ lái làm lại theo bố cục kiểu CarPlay: thanh ô màu bên trái, ảnh bìa nét, chữ và nút to, số tốc độ lớn.
+  - Lái xe chỉ còn **một Chế độ lái cố định**; nút **✕** (hoặc Back) về app chính thay vì thoát ra màn hình chính. Bỏ công tắc "Dùng như YouTube thường".
+  - Mở cùng Google Maps vẫn thấy tốc độ: khung chia đôi tự xếp lại, thẻ nhạc ở đáy màn Android Auto ghi thêm `km/h`.
+  - Bấm **VTV1** là vào thẳng màn truyền hình.
+  - Nút mic: hỏi quyền Micro trên điện thoại; bị chặn thì mở thẳng trang quyền.
+- **TiviNhà**: không đổi tính năng, cùng số phiên bản.
 
 ---
 
 ## Cài đặt nhanh
 
 ### DriveTune (điện thoại & Android Auto)
-1. Tải **`DriveTune-4.0.0.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest) và cài lên điện thoại (Android 15+).
+1. Tải **`DriveTune-4.1.0.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest) và cài lên điện thoại (Android 15+).
 2. Mở app lần đầu và cấp quyền:
    - **Thông báo** (`POST_NOTIFICATIONS`) — giữ điều khiển phát nền.
-   - **Vị trí** (`ACCESS_FINE_LOCATION`) — đo tốc độ xe `km/h` bằng GPS cho đồng hồ tốc độ.
-   - **Micro** (`RECORD_AUDIO`) — chỉ hỏi khi bạn bấm nút **Giọng nói**.
+   - **Vị trí** (`ACCESS_FINE_LOCATION`) — đo tốc độ xe `km/h` bằng GPS; khi đang nối xe vẫn đo lúc app chạy nền để ghi lên thẻ nhạc.
+   - **Micro** (`RECORD_AUDIO`) — tìm bằng giọng nói qua dịch vụ nhận giọng nói của Google (không dùng Gemini). Nên cấp trên điện thoại trước khi lên xe.
 3. Bật **Unknown sources** trong Android Auto:
    - Mở app **Android Auto** → kéo xuống bấm liên tục vào **Version (Phiên bản)** ~10 lần để bật Developer mode.
    - Vào **⋮ → Developer settings** → bật **Unknown sources**.
    - Cắm điện thoại vào xe (hoặc kết nối AA không dây), mở danh sách ứng dụng sẽ thấy icon **YouTube**.
 
 ### TiviNhà (Android TV / Google TV)
-1. Tải **`TiviNha-4.0.0.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest).
-2. Cài lên TV qua Downloader / Send Files to TV / USB hoặc `adb install -r TiviNha-4.0.0.apk`.
+1. Tải **`TiviNha-4.1.0.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest).
+2. Cài lên TV qua Downloader / Send Files to TV / USB hoặc `adb install -r TiviNha-4.1.0.apk`.
 
 ---
 
@@ -114,8 +112,8 @@ Lấy trực tiếp luồng công khai, miễn phí từ máy chủ **VTV Go** (
 
 | Ứng dụng | Package | SDK | Phiên bản |
 | --- | --- | --- | --- |
-| DriveTune | `com.gsvn.aamusic` | minSdk 35 · targetSdk 36 | `4.0.0` (`versionCode 126`) |
-| TiviNhà | `com.gsvn.tivinha` | minSdk 26 · targetSdk 36 | `4.0.0` (`versionCode 126`) |
+| DriveTune | `com.gsvn.aamusic` | minSdk 35 · targetSdk 36 | `4.1.0` (`versionCode 127`) |
+| TiviNhà | `com.gsvn.tivinha` | minSdk 26 · targetSdk 36 | `4.1.0` (`versionCode 127`) |
 
 | Thành phần chính | Vai trò |
 | --- | --- |
@@ -137,7 +135,7 @@ Lấy trực tiếp luồng công khai, miễn phí từ máy chủ **VTV Go** (
 # Build APK debug
 ./gradlew :app:assembleDebug :tivinha:assembleDebug
 
-# Build APK release (tự xuất DriveTune-4.0.0.apk & TiviNha-4.0.0.apk ở thư mục gốc)
+# Build APK release (tự xuất DriveTune-4.1.0.apk & TiviNha-4.1.0.apk ở thư mục gốc)
 ./gradlew assembleRelease
 ```
 
