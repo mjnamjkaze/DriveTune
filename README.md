@@ -3,11 +3,11 @@
 Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTube không quảng cáo trên Android Auto & điện thoại** (`DriveTune`) và **xem YouTube không quảng cáo + truyền hình trực tiếp trên Android TV / Google TV** (`TiviNhà`).
 
 <p align="center">
-  <a href="https://github.com/mjnamjkaze/DriveTune/releases/latest"><b>⬇️ Tải bản 4.1.0 mới nhất (DriveTune &amp; TiviNhà)</b></a>
+  <a href="https://github.com/mjnamjkaze/DriveTune/releases/latest"><b>⬇️ Tải bản 4.1.1 mới nhất (DriveTune &amp; TiviNhà)</b></a>
 </p>
 
-- **`DriveTune-4.1.0.apk`** — điện thoại Android 15+ và Android Auto (hiển thị với tên **YouTube**).
-- **`TiviNha-4.1.0.apk`** — Android TV / Google TV (Android 8.0+ / API 26+).
+- **`DriveTune-4.1.1.apk`** — điện thoại Android 15+ và Android Auto (hiển thị với tên **YouTube**).
+- **`TiviNha-4.1.1.apk`** — Android TV / Google TV (Android 8.0+ / API 26+).
 
 ---
 
@@ -38,9 +38,9 @@ Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTub
 - **18 chủ đề mở rộng liên tục trong mục Yêu thích**: hơn **1.000 từ khoá** được chọn lọc theo từng chủ đề (Khoa học, Khám phá, Lịch sử, Sách nói, Nhạc Việt, Âu Mỹ, Nhạc Trung, Lofi, Acoustic…), tự nối dài hàng chờ khi nghe gần hết.
 - **Live TV — duy nhất VTV1**: mở tab hoặc lối tắt **VTV1** là phát ngay luồng VTV Go chính chủ, hiển thị chương trình đang chiếu / kế tiếp khi có lịch.
 - **Hiện video ngay trong Drive Mode** (mặc định bật): phóng player toàn màn hình dưới lớp HUD bán trong suốt; chạm giữa màn hình để ẩn/hiện HUD. Tắt nút video (hoặc tắt trong Cài đặt) để chuyển về chế độ **chỉ nghe tiếng** và tự hạ luồng xuống 144p cho tiết kiệm dữ liệu.
-  - *Lưu ý Android Auto*: ứng dụng sử dụng cấu hình chiếu màn hình (`appCategory="game"`), vì vậy trên các bản Android Auto nguyên bản mới (ví dụ Android Auto 17.9) hệ thống sẽ cho xem video khi **xe đỗ** và tự khoá/làm xám icon ứng dụng khi **xe di chuyển** (chỉ còn điều khiển tiếng ở thẻ media). Trên điện thoại hoặc màn hình Android chạy app trực tiếp, bật `Hiện video` vẫn xem bình thường.
+  - *Lưu ý Android Auto*: ứng dụng sử dụng cấu hình chiếu màn hình (`appCategory="game"`), vì vậy trên các bản Android Auto nguyên bản mới (ví dụ Android Auto 17.9) hệ thống sẽ cho xem video khi **xe đỗ** và tự khoá/làm xám icon ứng dụng khi **xe di chuyển** (chỉ còn điều khiển tiếng ở thẻ media). Trên điện thoại không nối xe thì luôn xem bình thường.
 - **Hiện tốc độ xe (km/h) cỡ lớn**: công tắc **Cài đặt → LÁI XE → Hiện tốc độ xe (km/h)** (mặc định bật). Số lớn cạnh ảnh bìa khi chỉ nghe tiếng, ở góc trên phải khi xem video, và ghi trên thẻ nhạc khi Google Maps đang chiếm màn hình.
-- **App chính trên điện thoại**: trình xem YouTube không quảng cáo, có nút **Quay lại / Trang chủ**, tìm bằng giọng nói, nút ♥ lưu bài vào Yêu thích, Menu thư viện, xem toàn màn hình xoay ngang.
+- **App chính trên điện thoại**: trình xem YouTube không quảng cáo, có nút **Quay lại / Trang chủ**, tìm bằng giọng nói, nút ♥ lưu bài vào Yêu thích để nghe trên xe, xem toàn màn hình xoay ngang. Menu thư viện chỉ có ở Chế độ lái.
 - **Chặn quảng cáo 3 lớp + SponsorBlock + chặn preview**: lọc mạng, cắt khoá quảng cáo từ JSON ở `document-start`, dọn DOM/skip tự động, bỏ qua đoạn tài trợ cộng đồng (`sponsor.ajay.app`), chặn video tự phát xem thử trong danh sách.
 - **Phát nền & điều khiển vô lăng**: foreground service + `MediaSession` dùng chung, giữ phát khi tắt màn hình / chuyển app, nhận nút chuyển bài trên vô lăng và Trợ lý Google (`"Hey Google, phát … trên DriveTune"`).
 - **Tự cập nhật trong app**: kiểm tra GitHub Releases định kỳ (tối đa 6 giờ/lần) hoặc bấm kiểm tra thủ công trong Cài đặt để tải và cài đè APK trực tiếp.
@@ -58,9 +58,10 @@ Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTub
 
 ---
 
-## Phiên bản 4.1.0
+## Phiên bản 4.1.1
 
 - **DriveTune**:
+  - Không nối Android Auto thì app chạy như YouTube thường (luôn có hình, không có Menu); nối Android Auto thì chỉ có Chế độ lái.
   - Chế độ lái làm lại theo bố cục kiểu CarPlay: thanh ô màu bên trái, ảnh bìa nét, chữ và nút to, số tốc độ lớn.
   - Lái xe chỉ còn **một Chế độ lái cố định**; nút **✕** (hoặc Back) về app chính thay vì thoát ra màn hình chính. Bỏ công tắc "Dùng như YouTube thường".
   - Mở cùng Google Maps vẫn thấy tốc độ: khung chia đôi tự xếp lại, thẻ nhạc ở đáy màn Android Auto ghi thêm `km/h`.
@@ -73,7 +74,7 @@ Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTub
 ## Cài đặt nhanh
 
 ### DriveTune (điện thoại & Android Auto)
-1. Tải **`DriveTune-4.1.0.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest) và cài lên điện thoại (Android 15+).
+1. Tải **`DriveTune-4.1.1.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest) và cài lên điện thoại (Android 15+).
 2. Mở app lần đầu và cấp quyền:
    - **Thông báo** (`POST_NOTIFICATIONS`) — giữ điều khiển phát nền.
    - **Vị trí** (`ACCESS_FINE_LOCATION`) — đo tốc độ xe `km/h` bằng GPS; khi đang nối xe vẫn đo lúc app chạy nền để ghi lên thẻ nhạc.
@@ -84,21 +85,21 @@ Hai ứng dụng Android miễn phí cho hai nhu cầu riêng: **nghe/xem YouTub
    - Cắm điện thoại vào xe (hoặc kết nối AA không dây), mở danh sách ứng dụng sẽ thấy icon **YouTube**.
 
 ### TiviNhà (Android TV / Google TV)
-1. Tải **`TiviNha-4.1.0.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest).
-2. Cài lên TV qua Downloader / Send Files to TV / USB hoặc `adb install -r TiviNha-4.1.0.apk`.
+1. Tải **`TiviNha-4.1.1.apk`** tại trang [Releases](https://github.com/mjnamjkaze/DriveTune/releases/latest).
+2. Cài lên TV qua Downloader / Send Files to TV / USB hoặc `adb install -r TiviNha-4.1.1.apk`.
 
 ---
 
 ## Hỏi đáp
 
 **Xe đang chạy có xem được video trên màn Android Auto không?**
-Phụ thuộc chính sách của Android Auto trên từng máy/xe. Khi test thực tế trên Android Auto `17.9` (DHU), video phát full màn hình bình thường khi **xe đỗ**, nhưng khi giả lập **xe đang chạy** hệ thống Android Auto sẽ tự thoát về Coolwalk, làm xám icon ứng dụng và chỉ giữ tiếng phát ở thẻ media. App không tự khoá video khi bạn bật `Hiện video`.
+Phụ thuộc chính sách của Android Auto trên từng máy/xe. Khi test thực tế trên Android Auto `17.9` (DHU), video phát full màn hình bình thường khi **xe đỗ**, nhưng khi giả lập **xe đang chạy** hệ thống Android Auto sẽ tự thoát về Coolwalk, làm xám icon ứng dụng và chỉ giữ tiếng phát ở thẻ media. App không tự khoá video khi bạn bật `Hiện video khi lái xe`.
 
 **Nút chuyển bài vô lăng đi theo danh sách nào?**
 Đi theo hàng chờ hiện tại (chủ đề đang phát, Yêu thích hoặc kết quả giọng nói); sắp hết hàng chờ sẽ tự mở rộng thêm bài cùng chủ đề hoặc bài liên quan.
 
 **Chế độ tiết kiệm dữ liệu dùng thế nào?**
-Tắt nút video ở Drive Mode (hoặc tắt **Hiện video** trong Cài đặt) để ẩn bề mặt video và ép luồng xuống 144p (~90 MB/giờ thay vì ~700–1200 MB/giờ ở 720p).
+Tắt nút video ở Drive Mode (hoặc tắt **Hiện video khi lái xe** trong Cài đặt) để ẩn bề mặt video và ép luồng xuống 144p (~90 MB/giờ thay vì ~700–1200 MB/giờ ở 720p).
 
 **Cập nhật bản mới ở đâu?**
 Mở **Cài đặt** (chạm logo trên thanh tìm kiếm của DriveTune hoặc mục Cài đặt trên TiviNhà) → dòng **Kiểm tra cập nhật** / **Cập nhật lên bản …** để tải và cài đè trực tiếp.
@@ -112,8 +113,8 @@ Lấy trực tiếp luồng công khai, miễn phí từ máy chủ **VTV Go** (
 
 | Ứng dụng | Package | SDK | Phiên bản |
 | --- | --- | --- | --- |
-| DriveTune | `com.gsvn.aamusic` | minSdk 35 · targetSdk 36 | `4.1.0` (`versionCode 127`) |
-| TiviNhà | `com.gsvn.tivinha` | minSdk 26 · targetSdk 36 | `4.1.0` (`versionCode 127`) |
+| DriveTune | `com.gsvn.aamusic` | minSdk 35 · targetSdk 36 | `4.1.1` (`versionCode 128`) |
+| TiviNhà | `com.gsvn.tivinha` | minSdk 26 · targetSdk 36 | `4.1.1` (`versionCode 128`) |
 
 | Thành phần chính | Vai trò |
 | --- | --- |
@@ -135,7 +136,7 @@ Lấy trực tiếp luồng công khai, miễn phí từ máy chủ **VTV Go** (
 # Build APK debug
 ./gradlew :app:assembleDebug :tivinha:assembleDebug
 
-# Build APK release (tự xuất DriveTune-4.1.0.apk & TiviNha-4.1.0.apk ở thư mục gốc)
+# Build APK release (tự xuất DriveTune-4.1.1.apk & TiviNha-4.1.1.apk ở thư mục gốc)
 ./gradlew assembleRelease
 ```
 
